@@ -72,7 +72,7 @@ The platform provides visibility into security events, alerts, and incident work
 
 ## Author
 
-Chioma Precious Ogbonna
+FAVOUR EBUANEKPE
 
 ISC2 Certified in Cybersecurity (CC)
 Ethical Hacker | Cybersecurity Analyst
